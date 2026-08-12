@@ -1,0 +1,29 @@
+# Secrets & local data
+.env
+*.env
+loopwright/.env
+
+# Databases
+*.db
+*.db-shm
+*.db-wal
+data/*.db
+loopwright/data/*.db
+
+# Logs & Audit output
+logs/*.json
+loopwright/logs/*.json
+
+# Python & Virtual Environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# IDEs & System
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

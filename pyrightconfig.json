@@ -1,0 +1,11 @@
+{
+  "executionEnvironments": [
+    {
+      "root": "loopwright",
+      "venvPath": "loopwright",
+      "venv": ".venv"
+    }
+  ],
+  "venvPath": "loopwright",
+  "venv": ".venv"
+}
